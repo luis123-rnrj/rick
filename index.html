@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="Styles.css">
+
+</head>
+
+<body>
+
+
+    <div class="containerGeneral">
+
+        <ul class="nav justify-content-center py-3">
+            <h1 class="titulo">
+                <li class="nav-item">
+                    <a class="nav-link active titulo" aria-current="page" href="#">RICK  &&  MORTY EXPLORER </a>
+                    <h5 class="titulo">BUSCA Y FILTRA EL PERSONAJE EN TIEMPO REAL</h5>
+                </li>
+            </h1>
+
+        </ul>
+
+        <div class="container">
+
+            <nav class="navbar navbar-expand-lg navbar-dark fondo">
+                <div class="container-fluid fondo py-1">
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+
+                        <!-- Buscador -->
+                        <form class="d-flex align-items-center me-10">
+                            <input id="buscador" class="form-control me-3" type="search" placeholder="Search"
+                                aria-label="Search">
+
+                            <button id="btnBuscar" class="btn text-white border-0 btn-outline-success" type="submit">
+                                Buscar
+                            </button>
+                        </form>
+
+                        <!-- Dropdown 
+                        <ul id="select" class="navbar-nav">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Todos
+                                </a>
+
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">Alive</a></li>
+                                    <li><a class="dropdown-item" href="#">Dead</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Unknown</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                            -->
+
+                        <select id="select">
+                            <option value="" selected>Todos</option>
+                            <option value="alive">Alive</option>
+                            <option value="dead">Dead</option>
+                            <option value="unknown">Unknown</option>
+                        </select>
+                        <button id="btnNext" class="btn text-white border-0 btn-outline-success" type="submit">
+                            Siguiente
+                        </button>
+                        <button id="btnPrev" class="btn text-white border-0 btn-outline-success" type="submit">
+                            Anterior
+                        </button>
+
+                    </div>
+                </div>
+            </nav>
+
+
+        </div>
+
+
+        <div class="container ">
+            <div id="container" class="row g-4 margen justify-content-center">
+
+//contenido para mostrar las cards
+
+            </div>
+        </div>
+    </div>
+ <!--
+    <div class="d-flex justify-content-center gap-3 mt-4">
+        <button id="btnPrev" class="btn btn-secondary">← Regresar</button>
+        <button id="btnNext" class="btn btn-primary">Next →</button>
+    </div>
+-->
+    <script src="rick.js"></script>
+    <script src="main.js"></script>
+</body>

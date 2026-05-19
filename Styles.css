@@ -1,0 +1,39 @@
+
+.fondo{
+margin-bottom: 50px;
+background-color: blue;
+}
+.letra{
+    color: black;
+}
+
+.margen{
+    margin-top: -50px;
+}
+.grid-peliculas img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+.grid-peliculas img:hover {
+  transform: scale(1.05);
+}
+.titulo{
+color: white;
+}
+
+
+.color {
+    background-color:blue;  /* azul Bootstrap */
+    color: white;
+    border-color: blue;      /* borde azul */
+}
+
+.fondo .nav-link,
+.fondo .dropdown-toggle {
+    color: blue;
+}
+.containerGeneral{
+background-color: blue;
+}
